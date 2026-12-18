@@ -2,6 +2,8 @@
 
 Relay is a Kanban workspace for organizing projects into boards, lists, and cards. Move cards as work progresses, pick up where you left off, and use Gemini to summarize progress, blockers, and next steps.
 
+Live Demo: https://relay-kanban-zeta.vercel.app/
+
 ## Features
 
 - Create and manage multiple boards, lists, and cards.
